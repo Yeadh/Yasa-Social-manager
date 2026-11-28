@@ -176,9 +176,10 @@
   "d:ben-muslim:195",
   "q:2:104",
   "q:2:105",
-  "d:ben-bukhari:149"
+  "d:ben-bukhari:149",
+  "q:2:106"
  ],
- "next_global": 113,
+ "next_global": 114,
  "hadith_next": {
   "ben-muslim": 195,
   "ben-bukhari": 149
