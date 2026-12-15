@@ -235,11 +235,12 @@
   "q:2:156",
   "d:ben-muslim:208",
   "q:2:157",
-  "q:2:158"
+  "q:2:158",
+  "d:ben-bukhari:196"
  ],
  "next_global": 166,
  "hadith_next": {
   "ben-muslim": 208,
-  "ben-bukhari": 177
+  "ben-bukhari": 196
  }
 }
